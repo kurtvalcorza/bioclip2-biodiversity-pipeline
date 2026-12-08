@@ -1,0 +1,747 @@
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+[colab] Parsing notebook '<local-run-dir>/DIMER_Philippine_Biodiversity_Field_Survey_Capstone_e574fa9_colab-cli-t4.ipynb'...
+[colab] Executing cell 1/14 - code-03...
+Device: Tesla T4
+Run directory: /content/outputs/philippine_biodiversity/d4ce3868fa15
+[colab] Executing cell 2/14 - code-04...
+Embedded implementation, dependencies and manifests verified.
+[colab] Executing cell 3/14 - code-05...
+Creating the isolated Python 3.12.12 environment...
+Installing the hashed dependency lock (several minutes; CUDA wheels are large)...
+Python 3.12.12
+torch 2.11.0+cu130 CUDA 13.0
+GPU Tesla T4
+Environment ready in 65 s (uv 1 s, venv 2 s, install 59 s).
+[colab] Executing cell 4/14 - code-07...
+Running prepare in a separate process. Log: /content/outputs/philippine_biodiversity/d4ce3868fa15/prepare.log
+{"stage": "prepare", "products": 17, "status": "complete"}
+
+                                                         
+ label                     split       images  observers 
+ ─────────────────────────────────────────────────────── 
+ philippine_pied_fantail   train       8       8         
+ philippine_pied_fantail   validation  3       3         
+ philippine_pied_fantail   test        3       3         
+ philippine_bulbul         train       8       4         
+ philippine_bulbul         validation  3       2         
+ philippine_bulbul         test        3       3         
+ coleto                    train       8       5         
+ coleto                    validation  3       3         
+ coleto                    test        3       2         
+ philippine_serpent_eagle  train       8       5         
+ philippine_serpent_eagle  validation  3       2         
+ philippine_serpent_eagle  test        3       2         
+                                                         
+File (Colab Files panel, folder icon on the left): outputs/philippine_biodiversity/d4ce3868fa15/outputs/dataset_summary.csv
+
+                               
+ role        images  observers 
+ ───────────────────────────── 
+ train       32      14        
+ validation  12      5         
+ test        12      4         
+                               
+File (Colab Files panel, folder icon on the left): outputs/philippine_biodiversity/d4ce3868fa15/outputs/observer_roles.csv
+
+                                                                                
+ check                                   value                                  
+ ────────────────────────────────────────────────────────────────────────────── 
+ canonical photographs                   56                                     
+ probe images (never scored)             5                                      
+ species                                 4                                      
+ observers (canonical)                   23                                     
+ split counts                            32/12/12                               
+ observation dates                       2010-04-19 to 2026-06-30               
+ width range (px)                        224 to 1024                            
+ height range (px)                       224 to 1024                            
+ photo licences                          cc-by: 57; cc0: 4                      
+ precise location fields in the          none (refused if present)              
+ manifest                                                                       
+ GPS EXIF in downloaded images           none (refused if present)              
+ duplicate photo/observation IDs or      none (refused if present)              
+ bytes                                                                          
+ near-duplicate images (dHash distance   none (refused if present)              
+ <= 4)                                                                          
+ identified below species:               Sarcops calvus melanonotus kept as     
+ inat-344854106-628387309                coleto (verified_subspecies_ancestor)  
+ canonical photographs observed after    13                                     
+ 2025-05 (BioCLIP 2 release)                                                    
+ crop limitation, observation 217651776  Fantail small and difficult to locate  
+                                         in centre crop.                        
+ crop limitation, observation 339451045  Outside-species sparrow small in       
+                                         centre crop.                           
+                                                                                
+File (Colab Files panel, folder icon on the left): outputs/philippine_biodiversity/d4ce3868fa15/outputs/dataset_audit.csv
+
+                                                                                
+ Evidence                    Value                                              
+ ────────────────────────────────────────────────────────────────────────────── 
+ downloaded records          60                                                 
+ downloaded bytes            23918875                                           
+ seconds                     32.3613                                            
+ generated synthetic probes  1                                                  
+ note                        fetch plus hash, decode, dHash and EXIF validation 
+                             of every manifest image; synthetic probes are      
+                             generated locally and verified by decoded pixels   
+                                                                                
+File (Colab Files panel, folder icon on the left): outputs/philippine_biodiversity/d4ce3868fa15/outputs/download_dataset.json
+contact train
+<IPython.core.display.Image object>
+
+[Image saved to: /tmp/tmp1qygx10u.png]
+
+                                                                                
+ id              attribution     observation_u…  license_code  license_url      
+ ────────────────────────────────────────────────────────────────────────────── 
+ inat-15178934…  (c) Forest      https://www.i…  cc-by         https://creativ… 
+                 Botial-Jarvis,                                                 
+                 some rights                                                    
+                 reserved (CC                                                   
+                 BY)                                                            
+ inat-19311353…  (c) Forest      https://www.i…  cc-by         https://creativ… 
+                 Botial-Jarvis,                                                 
+                 some rights                                                    
+                 reserved (CC                                                   
+                 BY)                                                            
+ inat-10303549…  (c) Forest      https://www.i…  cc-by         https://creativ… 
+                 Botial-Jarvis,                                                 
+                 some rights                                                    
+                 reserved (CC                                                   
+                 BY)                                                            
+ inat-34485410…  (c) tlaloc27,   https://www.i…  cc-by         https://creativ… 
+                 some rights                                                    
+                 reserved (CC                                                   
+                 BY)                                                            
+ inat-35408035…  (c) Ben         https://www.i…  cc-by         https://creativ… 
+                 Costamagna,                                                    
+                 some rights                                                    
+                 reserved (CC                                                   
+                 BY)                                                            
+ inat-19133604…  (c) Cheongweei  https://www.i…  cc-by         https://creativ… 
+                 Gan, some                                                      
+                 rights                                                         
+                 reserved (CC                                                   
+                 BY)                                                            
+ inat-19126290…  (c) Cheongweei  https://www.i…  cc-by         https://creativ… 
+                 Gan, some                                                      
+                 rights                                                         
+                 reserved (CC                                                   
+                 BY)                                                            
+ inat-25471673…  (c) Mathieu     https://www.i…  cc-by         https://creativ… 
+                 Soetens, some                                                  
+                 rights                                                         
+                 reserved (CC                                                   
+                 BY)                                                            
+                                                                                
+File (Colab Files panel, folder icon on the left): outputs/philippine_biodiversity/d4ce3868fa15/outputs/attribution.csv
+Showing 8 of 61 records. Open the CSV for all rows and fields.
+
+                                                                                
+ probe                  refused  reason                                         
+ ────────────────────────────────────────────────────────────────────────────── 
+ disallowed licence     True     Disallowed photo licence                       
+ missing attribution    True     Missing attribution/licence URL                
+ duplicate photo        True     Duplicate photo_id                             
+ duplicate observation  True     Duplicate observation_id                       
+ duplicate bytes        True     Duplicate sha256                               
+ coordinates            True     Precise location/private metadata forbidden:   
+                                 latitude                                       
+ too small              True     Image dimension ceiling                        
+ too large              True     Image dimension ceiling                        
+ unsupported format     True     Unsupported image format                       
+ missing test class     True     Canonical dataset requires four classes and 56 
+                                 records                                        
+ observer leakage       True     Observer leakage across roles                  
+ path traversal         True     Unsafe relative path: ../outside               
+ changed bytes          True     Modified image cache: inat-151789345-261947787 
+ changed sha256         True     Modified image cache: inat-151789345-261947787 
+                                                                                
+File (Colab Files panel, folder icon on the left): outputs/philippine_biodiversity/d4ce3868fa15/outputs/refusal_probe_results.csv
+[colab] Executing cell 5/14 - code-10...
+
+                                             
+ system    accuracy  macro_f1  top2_accuracy 
+ ─────────────────────────────────────────── 
+ majority  0.2500    0.1000    undefined     
+ colour    0.4167    0.4111    0.5000        
+                                             
+File (Colab Files panel, folder icon on the left): outputs/philippine_biodiversity/d4ce3868fa15/outputs/validation_baselines.csv
+baseline validation
+<IPython.core.display.Image object>
+
+[Image saved to: /tmp/tmpcph8qrcl.png]
+[colab] Executing cell 6/14 - code-13...
+Running siglip-zero-shot in a separate process. Log: /content/outputs/philippine_biodiversity/d4ce3868fa15/siglip-zero-shot.log
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] Model config: bos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49406. This may result in unexpected behavior.
+[transformers] Model config: eos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49407. This may result in unexpected behavior.
+Loading weights:   0%|          | 0/408 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 408/408 [00:00<00:00, 4327.70it/s]
+Loading weights:   0%|          | 0/792 [00:00<?, ?it/s]
+Loading weights:  50%|█████     | 396/792 [00:00<00:00, 3954.80it/s]
+Loading weights: 100%|██████████| 792/792 [00:00<00:00, 4352.52it/s]
+{"stage": "siglip-zero-shot", "products": 5, "status": "complete"}
+
+                                                                                
+ Evidence               Value                                                   
+ ────────────────────────────────────────────────────────────────────────────── 
+ template               This is a photo of {}.                                  
+ label text lowercased  True                                                    
+ padding                max_length                                              
+ max length             64                                                      
+ score                  sigmoid(logits_per_image); not normalised across        
+                        candidates                                              
+ source                 Transformers SigLIP 2 usage notes (lowercased text,     
+                        padding to 64 tokens)                                   
+                                                                                
+File (Colab Files panel, folder icon on the left): outputs/philippine_biodiversity/d4ce3868fa15/outputs/siglip_preprocessing.json
+
+                                                            
+ system                   accuracy  macro_f1  top2_accuracy 
+ ────────────────────────────────────────────────────────── 
+ siglip_common            0.7500    0.6518    0.7500        
+ siglip_scientific        0.5000    0.3750    0.5000        
+ siglip_large_common      0.9167    0.9143    0.9167        
+ siglip_large_scientific  0.7500    0.7375    0.7500        
+                                                            
+File (Colab Files panel, folder icon on the left): outputs/philippine_biodiversity/d4ce3868fa15/outputs/validation_siglip.csv
+Running bioclip-zero-shot in a separate process. Log: /content/outputs/philippine_biodiversity/d4ce3868fa15/bioclip-zero-shot.log
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{"stage": "bioclip-zero-shot", "products": 9, "status": "complete"}
+
+                                                       
+ system              accuracy  macro_f1  top2_accuracy 
+ ───────────────────────────────────────────────────── 
+ bioclip_common      1.0000    1.0000    1.0000        
+ bioclip_scientific  0.9167    0.9143    1.0000        
+                                                       
+File (Colab Files panel, folder icon on the left): outputs/philippine_biodiversity/d4ce3868fa15/outputs/validation_bioclip.csv
+
+                                                                                
+ system           label           precision  recall  f1      support  predicted 
+ ────────────────────────────────────────────────────────────────────────────── 
+ bioclip_common   philippine_pi…  1.0000     1.0000  1.0000  3        3         
+ bioclip_common   philippine_bu…  1.0000     1.0000  1.0000  3        3         
+ bioclip_common   coleto          1.0000     1.0000  1.0000  3        3         
+ bioclip_common   philippine_se…  1.0000     1.0000  1.0000  3        3         
+ bioclip_scient…  philippine_pi…  1.0000     0.6667  0.8000  3        2         
+ bioclip_scient…  philippine_bu…  1.0000     1.0000  1.0000  3        3         
+ bioclip_scient…  coleto          0.7500     1.0000  0.8571  3        4         
+ bioclip_scient…  philippine_se…  1.0000     1.0000  1.0000  3        3         
+ siglip_common    philippine_pi…  0.7500     1.0000  0.8571  3        4         
+ siglip_common    philippine_bu…  0.6000     1.0000  0.7500  3        5         
+ siglip_common    coleto          0.0000     0.0000  0.0000  3        0         
+ siglip_common    philippine_se…  1.0000     1.0000  1.0000  3        3         
+ siglip_scienti…  philippine_pi…  0.3333     1.0000  0.5000  3        9         
+ siglip_scienti…  philippine_bu…  0.0000     0.0000  0.0000  3        0         
+ siglip_scienti…  coleto          0.0000     0.0000  0.0000  3        0         
+ siglip_scienti…  philippine_se…  1.0000     1.0000  1.0000  3        3         
+ siglip_large_c…  philippine_pi…  1.0000     1.0000  1.0000  3        3         
+ siglip_large_c…  philippine_bu…  0.7500     1.0000  0.8571  3        4         
+ siglip_large_c…  coleto          1.0000     0.6667  0.8000  3        2         
+ siglip_large_c…  philippine_se…  1.0000     1.0000  1.0000  3        3         
+ siglip_large_s…  philippine_pi…  1.0000     0.6667  0.8000  3        2         
+ siglip_large_s…  philippine_bu…  0.6000     1.0000  0.7500  3        5         
+ siglip_large_s…  coleto          0.5000     0.3333  0.4000  3        2         
+ siglip_large_s…  philippine_se…  1.0000     1.0000  1.0000  3        3         
+                                                                                
+File (Colab Files panel, folder icon on the left): outputs/philippine_biodiversity/d4ce3868fa15/outputs/validation_per_class.csv
+zero shot validation
+<IPython.core.display.Image object>
+
+[Image saved to: /tmp/tmpq835poqq.png]
+[colab] Executing cell 7/14 - code-16...
+Running representations in a separate process. Log: /content/outputs/philippine_biodiversity/d4ce3868fa15/representations.log
+{"stage": "representations", "products": 3, "status": "complete"}
+
+                                                
+ system       accuracy  macro_f1  top2_accuracy 
+ ────────────────────────────────────────────── 
+ bioclip_5nn  1.0000    1.0000    1.0000        
+                                                
+File (Colab Files panel, folder icon on the left): outputs/philippine_biodiversity/d4ce3868fa15/outputs/validation_knn.csv
+pca
+<IPython.core.display.Image object>
+
+[Image saved to: /tmp/tmp6fi0cg60.png]
+[colab] Executing cell 8/14 - code-19...
+Running adapt-head in a separate process. Log: /content/outputs/philippine_biodiversity/d4ce3868fa15/adapt-head.log
+{"stage": "adapt-head", "products": 7, "status": "complete"}
+
+                                                                           
+ Evidence                                           Value                  
+ ───────────────────────────────────────────────────────────────────────── 
+ trainable tensors                                  head.bias, head.weight 
+ trainable parameters                               3076                   
+ frozen                                             both BioCLIP towers    
+ optimizer                                          AdamW                  
+ learning rate grid                                 0.0001, 0.001, 0.01    
+ selected learning rate                             0.01                   
+ weight decay                                       0.0100                 
+ batch size                                         8                      
+ max epochs                                         20                     
+ selected epoch                                     20                     
+ selected validation cross entropy                  0.0177                 
+ head equals zero shot                              False                  
+ max abs weight change train validation             0.4676                 
+ max abs bias train validation                      0.1326                 
+ max abs logit change train validation              3.4820                 
+ predictions changed vs zero shot train validation  2                      
+ records compared train validation                  44                     
+                                                                           
+File (Colab Files panel, folder icon on the left): outputs/philippine_biodiversity/d4ce3868fa15/outputs/head_training.json
+
+                                                                                
+ Evidence                Value                                                  
+ ────────────────────────────────────────────────────────────────────────────── 
+ threshold               0.6202107991                                           
+ coverage                1.0000                                                 
+ count                   12                                                     
+ selective accuracy      1.0000                                                 
+ incorrect accepted      0                                                      
+ referred                0                                                      
+ selected learning rate  0.01                                                   
+ selected epoch          20                                                     
+ head equals zero shot   False                                                  
+ selection               minimum validation cross-entropy over the predeclared  
+                         learning-rate grid and epochs 0-20; ties keep the      
+                         earlier epoch, then the smaller rate                   
+ selection split         validation                                             
+ locked before test      True                                                   
+                                                                                
+File (Colab Files panel, folder icon on the left): outputs/philippine_biodiversity/d4ce3868fa15/outputs/selected_policy.json
+loss
+<IPython.core.display.Image object>
+
+[Image saved to: /tmp/tmp7k6d81tv.png]
+[colab] Executing cell 9/14 - code-22...
+Running evaluate in a separate process. Log: /content/outputs/philippine_biodiversity/d4ce3868fa15/evaluate.log
+/content/outputs/philippine_biodiversity/d4ce3868fa15/capstone.py:121: UserWarning: Glyph 21570 (\N{CJK UNIFIED IDEOGRAPH-5442}) missing from font(s) DejaVu Sans.
+  fig.savefig(destination, dpi=130, bbox_inches="tight")
+/content/outputs/philippine_biodiversity/d4ce3868fa15/capstone.py:121: UserWarning: Glyph 19968 (\N{CJK UNIFIED IDEOGRAPH-4E00}) missing from font(s) DejaVu Sans.
+  fig.savefig(destination, dpi=130, bbox_inches="tight")
+/content/outputs/philippine_biodiversity/d4ce3868fa15/capstone.py:121: UserWarning: Glyph 36215 (\N{CJK UNIFIED IDEOGRAPH-8D77}) missing from font(s) DejaVu Sans.
+  fig.savefig(destination, dpi=130, bbox_inches="tight")
+{"stage": "evaluate", "products": 18, "status": "complete"}
+
+                                                            
+ system                   accuracy  macro_f1  top2_accuracy 
+ ────────────────────────────────────────────────────────── 
+ majority                 0.2500    0.1000    undefined     
+ colour                   0.5000    0.4393    0.9167        
+ siglip_common            0.5000    0.3643    0.6667        
+ siglip_scientific        0.3333    0.2698    0.5000        
+ siglip_large_common      0.6667    0.6310    0.9167        
+ siglip_large_scientific  0.6667    0.6500    0.8333        
+ bioclip_common           0.9167    0.9143    1.0000        
+ bioclip_scientific       1.0000    1.0000    1.0000        
+ bioclip_5nn              1.0000    1.0000    1.0000        
+ bioclip_head             1.0000    1.0000    1.0000        
+                                                            
+File (Colab Files panel, folder icon on the left): outputs/philippine_biodiversity/d4ce3868fa15/outputs/metrics.csv
+
+                                                                                
+ syst…  accu…  accu…  macr…  macr…  accu…  macr…  accur…  accu…  test_…  paire… 
+ ────────────────────────────────────────────────────────────────────────────── 
+ majo…  0.25…  0.25…  0.10…  0.10…  True   True   0.0889  0.53…  4       -0.75… 
+ colo…  0.33…  0.66…  0.25…  0.61…  False  False  0.2538  0.74…  4       -0.50… 
+ sigl…  0.50…  0.50…  0.33…  0.40…  True   False  0.2538  0.74…  4       -0.50… 
+ sigl…  0.25…  0.50…  0.18…  0.35…  False  False  0.1381  0.60…  4       -0.66… 
+ sigl…  0.50…  0.83…  0.33…  0.83…  False  False  0.3906  0.86…  4       -0.33… 
+ sigl…  0.50…  0.83…  0.37…  0.83…  False  False  0.3906  0.86…  4       -0.33… 
+ bioc…  0.75…  1.00…  0.66…  1.00…  False  False  0.6461  0.98…  4       -0.08… 
+ bioc…  1.00…  1.00…  1.00…  1.00…  True   True   0.7575  1.00…  4       0.0000 
+ bioc…  1.00…  1.00…  1.00…  1.00…  True   True   0.7575  1.00…  4       0.0000 
+ bioc…  1.00…  1.00…  1.00…  1.00…  True   True   0.7575  1.00…  4       0.0000 
+                                                                                
+File (Colab Files panel, folder icon on the left): outputs/philippine_biodiversity/d4ce3868fa15/outputs/metrics.csv
+
+                                                                                
+ system           label           precision  recall  f1      support  predicted 
+ ────────────────────────────────────────────────────────────────────────────── 
+ majority         philippine_pi…  0.0000     0.0000  0.0000  3        0         
+ majority         philippine_bu…  0.0000     0.0000  0.0000  3        0         
+ majority         coleto          0.2500     1.0000  0.4000  3        12        
+ majority         philippine_se…  0.0000     0.0000  0.0000  3        0         
+ colour           philippine_pi…  0.5000     0.3333  0.4000  3        2         
+ colour           philippine_bu…  0.7500     1.0000  0.8571  3        4         
+ colour           coleto          0.0000     0.0000  0.0000  3        1         
+ colour           philippine_se…  0.4000     0.6667  0.5000  3        5         
+ siglip_common    philippine_pi…  0.0000     0.0000  0.0000  3        0         
+ siglip_common    philippine_bu…  0.4286     1.0000  0.6000  3        7         
+ siglip_common    coleto          0.0000     0.0000  0.0000  3        1         
+ siglip_common    philippine_se…  0.7500     1.0000  0.8571  3        4         
+ siglip_scienti…  philippine_pi…  0.1667     0.3333  0.2222  3        6         
+ siglip_scienti…  philippine_bu…  0.0000     0.0000  0.0000  3        2         
+ siglip_scienti…  coleto          0.0000     0.0000  0.0000  3        0         
+ siglip_scienti…  philippine_se…  0.7500     1.0000  0.8571  3        4         
+ siglip_large_c…  philippine_pi…  1.0000     0.3333  0.5000  3        1         
+ siglip_large_c…  philippine_bu…  0.5000     1.0000  0.6667  3        6         
+ siglip_large_c…  coleto          1.0000     0.3333  0.5000  3        1         
+ siglip_large_c…  philippine_se…  0.7500     1.0000  0.8571  3        4         
+ siglip_large_s…  philippine_pi…  1.0000     0.3333  0.5000  3        1         
+ siglip_large_s…  philippine_bu…  0.4286     1.0000  0.6000  3        7         
+ siglip_large_s…  coleto          1.0000     0.3333  0.5000  3        1         
+ siglip_large_s…  philippine_se…  1.0000     1.0000  1.0000  3        3         
+ bioclip_common   philippine_pi…  1.0000     0.6667  0.8000  3        2         
+ bioclip_common   philippine_bu…  1.0000     1.0000  1.0000  3        3         
+ bioclip_common   coleto          0.7500     1.0000  0.8571  3        4         
+ bioclip_common   philippine_se…  1.0000     1.0000  1.0000  3        3         
+ bioclip_scient…  philippine_pi…  1.0000     1.0000  1.0000  3        3         
+ bioclip_scient…  philippine_bu…  1.0000     1.0000  1.0000  3        3         
+ bioclip_scient…  coleto          1.0000     1.0000  1.0000  3        3         
+ bioclip_scient…  philippine_se…  1.0000     1.0000  1.0000  3        3         
+ bioclip_5nn      philippine_pi…  1.0000     1.0000  1.0000  3        3         
+ bioclip_5nn      philippine_bu…  1.0000     1.0000  1.0000  3        3         
+ bioclip_5nn      coleto          1.0000     1.0000  1.0000  3        3         
+ bioclip_5nn      philippine_se…  1.0000     1.0000  1.0000  3        3         
+ bioclip_head     philippine_pi…  1.0000     1.0000  1.0000  3        3         
+ bioclip_head     philippine_bu…  1.0000     1.0000  1.0000  3        3         
+ bioclip_head     coleto          1.0000     1.0000  1.0000  3        3         
+ bioclip_head     philippine_se…  1.0000     1.0000  1.0000  3        3         
+                                                                                
+File (Colab Files panel, folder icon on the left): outputs/philippine_biodiversity/d4ce3868fa15/outputs/per_class_metrics.csv
+confusion test bioclip 5nn
+<IPython.core.display.Image object>
+
+[Image saved to: /tmp/tmpzxma0z81.png]
+confusion test bioclip common
+<IPython.core.display.Image object>
+
+[Image saved to: /tmp/tmp4pp8xii0.png]
+confusion test bioclip head
+<IPython.core.display.Image object>
+
+[Image saved to: /tmp/tmpmzqo0fwa.png]
+confusion test bioclip scientific
+<IPython.core.display.Image object>
+
+[Image saved to: /tmp/tmpmkade9wv.png]
+confusion test colour
+<IPython.core.display.Image object>
+
+[Image saved to: /tmp/tmpwe7j1rbj.png]
+confusion test majority
+<IPython.core.display.Image object>
+
+[Image saved to: /tmp/tmpdbrlmyml.png]
+confusion test siglip common
+<IPython.core.display.Image object>
+
+[Image saved to: /tmp/tmp9gyzhg9p.png]
+confusion test siglip large common
+<IPython.core.display.Image object>
+
+[Image saved to: /tmp/tmpo98n5m35.png]
+confusion test siglip large scientific
+<IPython.core.display.Image object>
+
+[Image saved to: /tmp/tmpxb8u99k2.png]
+confusion test siglip scientific
+<IPython.core.display.Image object>
+
+[Image saved to: /tmp/tmpm1haes8i.png]
+
+                                                                                
+ category  id        availab…  shown  truth      predict…  margin     decision  
+ ────────────────────────────────────────────────────────────────────────────── 
+ highest…  inat-37…  12        True   philippi…  philipp…  0.999999…  accept    
+ correct                                                                        
+ highest…  undefin…  0         False  undefined  undefin…  undefined  undefined 
+ incorre…                                                                       
+ lowest    inat-27…  12        True   coleto     coleto    0.635790…  accept    
+ margin                                                                         
+ head and  inat-31…  8         True   philippi…  philipp…  0.862338…  accept    
+ SigLIP                                                                         
+ (scient…                                                                       
+ disagree                                                                       
+                                                                                
+File (Colab Files panel, folder icon on the left): outputs/philippine_biodiversity/d4ce3868fa15/outputs/error_panel.csv
+errors
+<IPython.core.display.Image object>
+
+[Image saved to: /tmp/tmpa_m2hjmr.png]
+[colab] Executing cell 10/14 - code-25...
+Running triage in a separate process. Log: /content/outputs/philippine_biodiversity/d4ce3868fa15/triage.log
+{"stage": "triage", "products": 6, "status": "complete"}
+
+                                                                                
+ split     count  threshold  coverage  selecti…  referred  incorrec…  canonical 
+ ────────────────────────────────────────────────────────────────────────────── 
+ validat…  12     0          1.0000    1.0000    0         0          False     
+ validat…  12     0.620210…  1.0000    1.0000    0         0          True      
+ validat…  11     0.999889…  0.9167    1.0000    1         0          False     
+ validat…  10     0.999893…  0.8333    1.0000    2         0          False     
+ validat…  9      0.999921…  0.7500    1.0000    3         0          False     
+ validat…  8      0.999964…  0.6667    1.0000    4         0          False     
+ validat…  7      0.999991…  0.5833    1.0000    5         0          False     
+ validat…  6      0.999994…  0.5000    1.0000    6         0          False     
+ validat…  5      0.999997…  0.4167    1.0000    7         0          False     
+ validat…  4      0.999999…  0.3333    1.0000    8         0          False     
+ validat…  3      0.999999…  0.2500    1.0000    9         0          False     
+ validat…  2      0.999999…  0.1667    1.0000    10        0          False     
+ validat…  1      0.999999…  0.0833    1.0000    11        0          False     
+ validat…  0      0.999999…  0.0000    undefin…  12        0          False     
+ test      12     0          1.0000    1.0000    0         0          False     
+ test      12     0.620210…  1.0000    1.0000    0         0          True      
+ test      12     0.635790…  1.0000    1.0000    0         0          False     
+ test      11     0.862338…  0.9167    1.0000    1         0          False     
+ test      10     0.998787…  0.8333    1.0000    2         0          False     
+ test      9      0.998983…  0.7500    1.0000    3         0          False     
+ test      8      0.999458…  0.6667    1.0000    4         0          False     
+ test      7      0.999914…  0.5833    1.0000    5         0          False     
+ test      6      0.999995…  0.5000    1.0000    6         0          False     
+ test      5      0.999996…  0.4167    1.0000    7         0          False     
+ test      4      0.999998…  0.3333    1.0000    8         0          False     
+ test      3      0.999998…  0.2500    1.0000    9         0          False     
+ test      2      0.999999…  0.1667    1.0000    10        0          False     
+ test      1      0.999999…  0.0833    1.0000    11        0          False     
+ test      0      0.999999…  0.0000    undefin…  12        0          False     
+                                                                                
+File (Colab Files panel, folder icon on the left): outputs/philippine_biodiversity/d4ce3868fa15/outputs/risk_coverage.csv
+
+                                                               
+ label                     count  referred  incorrect_accepted 
+ ───────────────────────────────────────────────────────────── 
+ philippine_pied_fantail   3      0         0                  
+ philippine_bulbul         3      0         0                  
+ coleto                    3      0         0                  
+ philippine_serpent_eagle  3      0         0                  
+                                                               
+File (Colab Files panel, folder icon on the left): outputs/philippine_biodiversity/d4ce3868fa15/outputs/referral_by_species.csv
+
+                                                                                
+ Evidence   Value                                                               
+ ────────────────────────────────────────────────────────────────────────────── 
+ lower      0                                                                   
+ canonical  0.6202107991                                                        
+ higher     0.999889479                                                         
+ rule       adjacent distinct validation candidate thresholds around the locked 
+            value                                                               
+                                                                                
+File (Colab Files panel, folder icon on the left): outputs/philippine_biodiversity/d4ce3868fa15/outputs/activity_thresholds.json
+risk coverage
+<IPython.core.display.Image object>
+
+[Image saved to: /tmp/tmpfw7kmz4v.png]
+[colab] Executing cell 11/14 - Display-only review-threshold activity...
+Locked threshold: 0.6202107991; display-only threshold (canonical): 0.6202107991
+Running triage in a separate process. Log: /content/outputs/philippine_biodiversity/d4ce3868fa15/triage.log
+
+                                   
+ Evidence             Value        
+ ───────────────────────────────── 
+ display only         True         
+ canonical threshold  0.6202107991 
+ display threshold    0.6202107991 
+                                   
+
+                                                                                
+ threshold     count  coverage  selective_accura…  referred  incorrect_accepted 
+ ────────────────────────────────────────────────────────────────────────────── 
+ 0.6202107991  12     1.0000    1.0000             0         0                  
+                                                                                
+File (Colab Files panel, folder icon on the left): outputs/philippine_biodiversity/d4ce3868fa15/outputs/activity.json
+activity
+<IPython.core.display.Image object>
+
+[Image saved to: /tmp/tmp29d3kyb5.png]
+[colab] Executing cell 12/14 - code-29...
+
+                                                                                
+ id            system        truth         prediction   margin        accepted  
+ ────────────────────────────────────────────────────────────────────────────── 
+ inat-347455…  bioclip_head  outside_bir…  philippine…  0.9114133127  True      
+ inat-339451…  bioclip_head  outside_bir…  philippine…  0.195016903   False     
+ inat-255155…  bioclip_head  nonbird_but…  philippine…  0.9969041704  True      
+ inat-379912…  bioclip_head  nonbird_sna…  philippine…  0.9946465692  True      
+ blank-contr…  bioclip_head  blank_contr…  philippine…  0.5262919035  False     
+ inat-347455…  majority      outside_bir…  coleto       1             undefined 
+ inat-339451…  majority      outside_bir…  coleto       1             undefined 
+ inat-255155…  majority      nonbird_but…  coleto       1             undefined 
+ inat-379912…  majority      nonbird_sna…  coleto       1             undefined 
+ blank-contr…  majority      blank_contr…  coleto       1             undefined 
+ inat-347455…  colour        outside_bir…  philippine…  0.009382411…  undefined 
+ inat-339451…  colour        outside_bir…  philippine…  0.000213720…  undefined 
+ inat-255155…  colour        nonbird_but…  philippine…  0.000695915…  undefined 
+ inat-379912…  colour        nonbird_sna…  philippine…  0.000500237…  undefined 
+ blank-contr…  colour        blank_contr…  philippine…  0.0118920211  undefined 
+ inat-347455…  siglip_comm…  outside_bir…  philippine…  0.001535952…  undefined 
+ inat-339451…  siglip_comm…  outside_bir…  philippine…  0.007667038…  undefined 
+ inat-255155…  siglip_comm…  nonbird_but…  coleto       0.000293331…  undefined 
+ inat-379912…  siglip_comm…  nonbird_sna…  coleto       0.000324121…  undefined 
+ blank-contr…  siglip_comm…  blank_contr…  coleto       9.063830657…  undefined 
+ inat-347455…  siglip_scie…  outside_bir…  philippine…  0.009810021…  undefined 
+ inat-339451…  siglip_scie…  outside_bir…  philippine…  0.000723357…  undefined 
+ inat-255155…  siglip_scie…  nonbird_but…  philippine…  0.000666092…  undefined 
+ inat-379912…  siglip_scie…  nonbird_sna…  philippine…  0.007240178…  undefined 
+ blank-contr…  siglip_scie…  blank_contr…  philippine…  7.638338502…  undefined 
+ inat-347455…  siglip_larg…  outside_bir…  coleto       0.054523628…  undefined 
+ inat-339451…  siglip_larg…  outside_bir…  philippine…  0.000752491…  undefined 
+ inat-255155…  siglip_larg…  nonbird_but…  coleto       0.000338683…  undefined 
+ inat-379912…  siglip_larg…  nonbird_sna…  coleto       0.000102728…  undefined 
+ blank-contr…  siglip_larg…  blank_contr…  philippine…  6.154912626…  undefined 
+ inat-347455…  siglip_larg…  outside_bir…  philippine…  0.055293381…  undefined 
+ inat-339451…  siglip_larg…  outside_bir…  philippine…  0.001039306…  undefined 
+ inat-255155…  siglip_larg…  nonbird_but…  philippine…  9.056630006…  undefined 
+ inat-379912…  siglip_larg…  nonbird_sna…  philippine…  0.000105263…  undefined 
+ blank-contr…  siglip_larg…  blank_contr…  philippine…  6.467662388…  undefined 
+ inat-347455…  bioclip_com…  outside_bir…  philippine…  0.005638304…  undefined 
+ inat-339451…  bioclip_com…  outside_bir…  philippine…  0.8764402677  undefined 
+ inat-255155…  bioclip_com…  nonbird_but…  coleto       0.5633395716  undefined 
+ inat-379912…  bioclip_com…  nonbird_sna…  philippine…  0.5212138416  undefined 
+ blank-contr…  bioclip_com…  blank_contr…  coleto       0.8866178439  undefined 
+ inat-347455…  bioclip_sci…  outside_bir…  coleto       0.055559192…  undefined 
+ inat-339451…  bioclip_sci…  outside_bir…  philippine…  0.6186774646  undefined 
+ inat-255155…  bioclip_sci…  nonbird_but…  philippine…  0.9525787583  undefined 
+ inat-379912…  bioclip_sci…  nonbird_sna…  philippine…  0.8488805769  undefined 
+ blank-contr…  bioclip_sci…  blank_contr…  coleto       0.1419758264  undefined 
+ inat-347455…  bioclip_5nn   outside_bir…  philippine…  1.325913548   undefined 
+ inat-339451…  bioclip_5nn   outside_bir…  philippine…  2.131328285   undefined 
+ inat-255155…  bioclip_5nn   nonbird_but…  philippine…  2.192817092   undefined 
+ inat-379912…  bioclip_5nn   nonbird_sna…  philippine…  0.6367762089  undefined 
+ blank-contr…  bioclip_5nn   blank_contr…  philippine…  0.581736207   undefined 
+                                                                                
+File (Colab Files panel, folder icon on the left): outputs/philippine_biodiversity/d4ce3868fa15/outputs/probe_predictions.csv
+probes
+<IPython.core.display.Image object>
+
+[Image saved to: /tmp/tmp7ohakctr.png]
+[colab] Executing cell 13/14 - code-32...
+Running reload in a separate process. Log: /content/outputs/philippine_biodiversity/d4ce3868fa15/reload.log
+{"stage": "reload", "products": 1, "status": "complete"}
+
+                                                                                
+ Evidence             Value                                                     
+ ────────────────────────────────────────────────────────────────────────────── 
+ score allclose       True                                                      
+ identical labels     True                                                      
+ identical referrals  True                                                      
+ max absolute error   0.0000                                                    
+ atol                 1.000e-06                                                 
+ rtol                 1.000e-05                                                 
+ fresh process        True                                                      
+ original pid         1836                                                      
+ reload pid           1898                                                      
+ adapter sha256       3cd707f45c718369df7b270de5d535f1a17a53a4d640c330cba6915b… 
+ batch composition    the same two test records, embedded together, as in the   
+                      bioclip-zero-shot stage                                   
+                                                                                
+File (Colab Files panel, folder icon on the left): outputs/philippine_biodiversity/d4ce3868fa15/outputs/verification_reload.json
+Running report in a separate process. Log: /content/outputs/philippine_biodiversity/d4ce3868fa15/report.log
+{"stage": "report", "products": 7, "status": "complete"}
+
+                                                                                
+ Evidence                  Value                                                
+ ────────────────────────────────────────────────────────────────────────────── 
+ status                    Candidate                                            
+ prediction metric parity  True                                                 
+ hosted release review     pending                                              
+ attribution review        pending                                              
+ archive                   results.zip is verified after it is written (CRC,    
+                           member digests, safe paths, excluded assets, size    
+                           and headline-metric recomputation); see              
+                           archive_verification.json, which cannot be inside    
+                           the archive it verifies                              
+                                                                                
+File (Colab Files panel, folder icon on the left): outputs/philippine_biodiversity/d4ce3868fa15/outputs/verification.json
+
+                                                                                
+ Evidence                               Value                                   
+ ────────────────────────────────────────────────────────────────────────────── 
+ crc                                    True                                    
+ member hashes                          True                                    
+ safe member paths                      True                                    
+ members                                45                                      
+ bytes                                  70462                                   
+ excluded assets absent                 True                                    
+ checked exclusions                     .png, .jpg, .jpeg, .webp, .img, .npy,   
+                                        .npz, .bin, .pt, .pth, .whl, cache/,    
+                                        weights/, env/, figures/                
+ headline metrics recomputed from       True                                    
+ archived predictions                                                           
+ systems recomputed                     10                                      
+                                                                                
+File (Colab Files panel, folder icon on the left): outputs/philippine_biodiversity/d4ce3868fa15/outputs/archive_verification.json
+
+                                                         
+ Evidence                                Value           
+ ─────────────────────────────────────────────────────── 
+ status                                  Candidate       
+ notebook revision                       0.2.2-candidate 
+ wall clock seconds since session start  307.0935        
+ stage seconds excluding report          217.9105        
+                                                         
+File (Colab Files panel, folder icon on the left): outputs/philippine_biodiversity/d4ce3868fa15/outputs/run_summary.json
+
+                                                                                
+ step             seconds   downloaded_bytes  peak_vram_bytes  peak_host_ram_b… 
+ ────────────────────────────────────────────────────────────────────────────── 
+ bootstrap: uv    0.6602    undefined         undefined        undefined        
+ download                                                                       
+ bootstrap:       2.0556    undefined         undefined        undefined        
+ environment                                                                    
+ bootstrap:       59.3180   undefined         undefined        undefined        
+ install                                                                        
+ download:        32.3613   23918875          undefined        undefined        
+ dataset                                                                        
+ (included in                                                                   
+ its stage)                                                                     
+ download:        16.4399   1539456760        undefined        undefined        
+ siglip                                                                         
+ (included in                                                                   
+ its stage)                                                                     
+ download:        37.5427   3564860511        undefined        undefined        
+ siglip_large                                                                   
+ (included in                                                                   
+ its stage)                                                                     
+ download:        28.1672   1710538981        undefined        undefined        
+ bioclip                                                                        
+ (included in                                                                   
+ its stage)                                                                     
+ stage: prepare   37.3473   undefined         undefined        260333568        
+ stage:           91.4434   undefined         3652958208       5044617216       
+ siglip-zero-sh…                                                                
+ stage:           53.8010   undefined         1827714048       4274061312       
+ bioclip-zero-s…                                                                
+ stage:           1.9635    undefined         undefined        260333568        
+ representations                                                                
+ stage:           4.2918    undefined         0                698904576        
+ adapt-head                                                                     
+ stage: evaluate  5.2754    undefined         undefined        260333568        
+ stage: triage    1.9133    undefined         undefined        260333568        
+ stage: reload    21.8747   undefined         1748415488       4253143040       
+ total:           279.9443  undefined         undefined        undefined        
+ bootstrap +                                                                    
+ stages before                                                                  
+ report                                                                         
+                                                                                
+File (Colab Files panel, folder icon on the left): outputs/philippine_biodiversity/d4ce3868fa15/outputs/runtime_summary.csv
+File (Colab Files panel, folder icon on the left): outputs/philippine_biodiversity/d4ce3868fa15/outputs/results.zip
+On this observer-disjoint sample of 56 Philippine bird photographs, with 12 test
+photographs from 4 held-out photographers (the largest share from one           
+photographer: 6), the BioCLIP head labelled 12 of 12 test photographs correctly,
+macro-F1 1.000 (species-stratified bootstrap 1.000-1.000; degenerate, so this   
+method gives no uncertainty for it), compared with [baselines]. With this few   
+photographers, uncertainty about performance on new photographers is not        
+reliably quantified here. The selected head did not equal the zero-shot         
+classifier (learning rate and epoch chosen on validation). The locked review    
+rule accepted 1.000 of test photographs with selective accuracy 1.000, while    
+[failure pattern] remained; this demonstrates the rule, it does not show a      
+review-workload benefit. Changing only the display threshold showed [trade-off].
+This supports [bounded use], but does not establish pretraining independence,   
+open-set recognition, nationwide accuracy, expert-level identification or that a
+gap between BioCLIP 2 and either SigLIP 2 checkpoint (including the             
+capacity-matched large one) is caused by biological pretraining alone. Next     
+collect [evidence].                                                             
+
+Values come from this run's metrics.csv, risk_coverage.csv and                  
+head_training.json; the bracketed items are yours to interpret. Completion notes
+are optional, not required submissions.                                         
+[colab] Executing cell 14/14 - Optional BYOD (default off)...
+Optional BYOD is off. The canonical capstone is complete.
+[colab] Saving notebook with outputs to '<local-run-dir>/DIMER_Philippine_Biodiversity_Field_Survey_Capstone_e574fa9_colab-cli-t4_output.ipynb'...
